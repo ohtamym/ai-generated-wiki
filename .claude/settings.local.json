@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest:*)",
+      "Bash(npm install)",
+      "Bash(npx tsc:*)",
+      "Bash(npx --package=typescript tsc --noEmit)",
+      "Bash(npm run dev)",
+      "Bash(npm install:*)",
+      "Bash(npm cache clean:*)",
+      "Bash(tree:*)",
+      "Bash(tasklist)",
+      "Bash(netstat:*)",
+      "Bash(taskkill:*)",
+      "Bash(curl:*)",
+      "mcp__supabase__list_tables",
+      "mcp__supabase__apply_migration",
+      "mcp__supabase__list_migrations",
+      "Bash(env)",
+      "Read(//c/Users/USER/**)",
+      "Bash(npx supabase:*)",
+      "Bash(powershell.exe -Command \"taskkill /F /PID 13288; taskkill /F /PID 8568; taskkill /F /PID 14100\")",
+      "Bash(cat:*)",
+      "Bash(npm test:*)",
+      "Bash(npm run test:coverage:*)",
+      "Bash(npm run test:e2e:ui:*)",
+      "Bash(npm run test:e2e:*)",
+      "WebFetch(domain:localhost)",
+      "Bash(npm run lint)",
+      "Bash(npm run test:performance:*)",
+      "Bash(findstr:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
